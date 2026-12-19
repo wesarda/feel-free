@@ -1,39 +1,26 @@
 {
   "city": "krakow",
-  "generatedAt": "2026-12-18T08:13:49.437Z",
+  "generatedAt": "2026-12-19T07:52:50.248Z",
   "sources": [
     {
       "id": "osm-places",
-      "status": "ok",
-      "fetchedAt": "2026-12-18T08:13:07.251Z",
-      "count": 1590,
-      "endpoint": "https://overpass-api.de/api/interpreter",
-      "coverage": {
-        "places": 1590,
-        "anyAccessInfo": 772,
-        "steps": 0,
-        "doorWidth": 3,
-        "toilet": 63,
-        "babyChanging": 27,
-        "recent": 1213
-      },
+      "status": "failed",
+      "error": "Overpass unavailable: overpass-api.de: fetch failed; overpass.private.coffee: Unexpected token '<', \"<?xml vers\"... is not valid JSON; maps.mail.ru: HTTP 504",
       "lastSuccess": "2026-12-18T08:13:07.251Z"
     },
     {
       "id": "osm-network",
-      "status": "ok",
-      "fetchedAt": "2026-12-18T08:13:48.963Z",
-      "count": 35666,
-      "endpoint": "https://overpass-api.de/api/interpreter",
+      "status": "failed",
+      "error": "Overpass unavailable: overpass-api.de: fetch failed; overpass.private.coffee: Unexpected token '<', \"<?xml vers\"... is not valid JSON; maps.mail.ru: HTTP 504",
       "lastSuccess": "2026-12-18T08:13:48.963Z"
     },
     {
       "id": "ztp-stops",
       "status": "ok",
-      "fetchedAt": "2026-12-18T08:13:49.436Z",
+      "fetchedAt": "2026-12-19T07:52:50.246Z",
       "count": 154,
       "endpoint": "https://services-eu1.arcgis.com/svTzSt3AvH7sK6q9/arcgis/rest/services/Przystanki_Komunikacji_Miejskiej_w_Krakowie/FeatureServer/0",
-      "lastSuccess": "2026-12-18T08:13:49.436Z"
+      "lastSuccess": "2026-12-19T07:52:50.246Z"
     }
   ]
 }
