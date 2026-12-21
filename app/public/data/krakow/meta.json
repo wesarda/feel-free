@@ -1,13 +1,13 @@
 {
   "city": "krakow",
-  "generatedAt": "2026-12-20T08:07:56.996Z",
+  "generatedAt": "2026-12-21T08:53:05.578Z",
   "sources": [
     {
       "id": "osm-places",
       "status": "ok",
-      "fetchedAt": "2026-12-20T08:07:19.226Z",
+      "fetchedAt": "2026-12-21T08:52:10.155Z",
       "count": 1589,
-      "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "endpoint": "https://overpass-api.de/api/interpreter",
       "coverage": {
         "places": 1589,
         "anyAccessInfo": 771,
@@ -17,23 +17,23 @@
         "babyChanging": 27,
         "recent": 1212
       },
-      "lastSuccess": "2026-12-20T08:07:19.226Z"
+      "lastSuccess": "2026-12-21T08:52:10.155Z"
     },
     {
       "id": "osm-network",
       "status": "ok",
-      "fetchedAt": "2026-12-20T08:07:56.230Z",
+      "fetchedAt": "2026-12-21T08:53:04.992Z",
       "count": 35667,
       "endpoint": "https://overpass-api.de/api/interpreter",
-      "lastSuccess": "2026-12-20T08:07:56.230Z"
+      "lastSuccess": "2026-12-21T08:53:04.992Z"
     },
     {
       "id": "ztp-stops",
       "status": "ok",
-      "fetchedAt": "2026-12-20T08:07:56.995Z",
+      "fetchedAt": "2026-12-21T08:53:05.576Z",
       "count": 154,
       "endpoint": "https://services-eu1.arcgis.com/svTzSt3AvH7sK6q9/arcgis/rest/services/Przystanki_Komunikacji_Miejskiej_w_Krakowie/FeatureServer/0",
-      "lastSuccess": "2026-12-20T08:07:56.995Z"
+      "lastSuccess": "2026-12-21T08:53:05.576Z"
     }
   ]
 }
