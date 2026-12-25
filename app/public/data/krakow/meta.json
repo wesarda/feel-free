@@ -1,28 +1,39 @@
 {
   "city": "krakow",
-  "generatedAt": "2026-12-24T08:50:22.629Z",
+  "generatedAt": "2026-12-25T09:01:25.853Z",
   "sources": [
     {
       "id": "osm-places",
-      "status": "failed",
-      "error": "Overpass unavailable: overpass-api.de: HTTP 502; overpass.private.coffee: HTTP 504; maps.mail.ru: HTTP 504",
-      "lastSuccess": "2026-12-23T08:45:38.315Z"
+      "status": "ok",
+      "fetchedAt": "2026-12-25T09:01:24.052Z",
+      "count": 1588,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "coverage": {
+        "places": 1588,
+        "anyAccessInfo": 770,
+        "steps": 0,
+        "doorWidth": 3,
+        "toilet": 63,
+        "babyChanging": 27,
+        "recent": 1211
+      },
+      "lastSuccess": "2026-12-25T09:01:24.052Z"
     },
     {
       "id": "osm-network",
       "status": "ok",
-      "fetchedAt": "2026-12-24T08:50:21.754Z",
+      "fetchedAt": "2026-12-25T09:01:25.382Z",
       "count": 35693,
       "endpoint": "https://overpass-api.de/api/interpreter",
-      "lastSuccess": "2026-12-24T08:50:21.754Z"
+      "lastSuccess": "2026-12-25T09:01:25.382Z"
     },
     {
       "id": "ztp-stops",
       "status": "ok",
-      "fetchedAt": "2026-12-24T08:50:22.627Z",
+      "fetchedAt": "2026-12-25T09:01:25.852Z",
       "count": 154,
       "endpoint": "https://services-eu1.arcgis.com/svTzSt3AvH7sK6q9/arcgis/rest/services/Przystanki_Komunikacji_Miejskiej_w_Krakowie/FeatureServer/0",
-      "lastSuccess": "2026-12-24T08:50:22.627Z"
+      "lastSuccess": "2026-12-25T09:01:25.852Z"
     }
   ]
 }
