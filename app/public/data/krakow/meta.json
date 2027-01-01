@@ -1,11 +1,11 @@
 {
   "city": "krakow",
-  "generatedAt": "2026-12-31T09:23:33.196Z",
+  "generatedAt": "2027-01-01T09:44:55.555Z",
   "sources": [
     {
       "id": "osm-places",
       "status": "ok",
-      "fetchedAt": "2026-12-31T09:23:31.639Z",
+      "fetchedAt": "2027-01-01T09:44:53.340Z",
       "count": 1589,
       "endpoint": "https://overpass-api.de/api/interpreter",
       "coverage": {
@@ -17,23 +17,23 @@
         "babyChanging": 27,
         "recent": 1210
       },
-      "lastSuccess": "2026-12-31T09:23:31.639Z"
+      "lastSuccess": "2027-01-01T09:44:53.340Z"
     },
     {
       "id": "osm-network",
       "status": "ok",
-      "fetchedAt": "2026-12-31T09:23:32.434Z",
+      "fetchedAt": "2027-01-01T09:44:54.814Z",
       "count": 35697,
       "endpoint": "https://overpass-api.de/api/interpreter",
-      "lastSuccess": "2026-12-31T09:23:32.434Z"
+      "lastSuccess": "2027-01-01T09:44:54.814Z"
     },
     {
       "id": "ztp-stops",
       "status": "ok",
-      "fetchedAt": "2026-12-31T09:23:33.194Z",
+      "fetchedAt": "2027-01-01T09:44:55.554Z",
       "count": 154,
       "endpoint": "https://services-eu1.arcgis.com/svTzSt3AvH7sK6q9/arcgis/rest/services/Przystanki_Komunikacji_Miejskiej_w_Krakowie/FeatureServer/0",
-      "lastSuccess": "2026-12-31T09:23:33.194Z"
+      "lastSuccess": "2027-01-01T09:44:55.554Z"
     }
   ]
 }
